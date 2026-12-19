@@ -1,0 +1,36 @@
+batch_size: 128
+cv_folds: 10
+data_dir: data/Breast_Cancer_Matrix
+drop_rate: 0.6
+graph: dual
+heads: 4
+hic: True
+hic_drop_rate: 0
+hic_norm: log
+hic_reduce: svd
+hic_reduce_dim: 5
+hic_type: ice
+hidden_channels: 128
+joint: False
+lr: 0.001
+load_data: False
+log_dir: log
+model: CGGADT
+neighbors: [20, 60]
+num_epochs: 500
+pan: False
+ppi: CPDB
+ppi_attn_drop: 0.2
+ppi_drop_rate: 0
+project: CGGADT
+random_seed: 45
+repeat: 1
+resolution: 10KB
+reverse: False
+sample_rate : 1.0
+sample_pos : 1.0
+sample_neg : 1.0
+stable : True
+out_dir: outs
+wandb: False
+weight_decay: 0.02

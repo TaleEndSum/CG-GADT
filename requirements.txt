@@ -1,0 +1,12 @@
+# Install PyTorch and matching torch-scatter / torch-sparse wheels first.
+torch==2.4.1
+torch-geometric==2.6.1
+torch-scatter==2.1.2
+torch-sparse==0.6.18
+transformers==4.46.3
+numpy==1.26.4
+scipy==1.14.1
+scikit-learn==1.5.2
+pandas>=2.0,<3.1
+PyYAML>=6.0,<7
+# Optional: wandb (only if enabled in the YAML file)
